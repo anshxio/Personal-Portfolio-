@@ -56,3 +56,21 @@ button {
   color: #FFFFFF;
   background: #007BA7;
 }
+@layer utilities {
+  .portrait-shape {
+    clip-path: polygon(
+      14% 0%,
+      100% 0%,
+      100% 87%,
+      86% 100%,
+      0% 100%,
+      0% 13%
+    );
+  }
+}
+@layer utilities {
+    .text-outline {
+        color: transparent;
+        -webkit-text-stroke: 1.5px #CCCCCC;
+    }
+}

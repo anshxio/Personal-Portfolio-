@@ -7,7 +7,7 @@ function Navbar() {
         {/* Logo */}
         <a
           href="#home"
-          className="font-display text-2xl font-extrabold tracking-tight transition-colors duration-300 hover:text-neon-rose"
+          className="font-display text-4xl font-extrabold tracking-tight transition-colors duration-300 hover:text-neon-rose"
         >
           ANSH<span className="text-cerulean">.DEV</span>
           <span className="text-neon-rose">_</span>
