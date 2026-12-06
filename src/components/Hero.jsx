@@ -48,8 +48,8 @@ function Hero() {
             <span className="block text-outline">EXPERIENCES</span>
           </h1>
           <p className="mt-8 font-mono text-lg text-zinc-400 leading relaxed max-w-[650]">
-            I am <span className="text-white font-semibold">Ansh Sharma</span>-
-            a developer turning complex ideas into fast, thoughtful, and
+            I am <span className="text-white font-semibold">Ansh Sharma</span> 
+            - a developer turning complex ideas into fast, thoughtful, and
             engaging digital products.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
