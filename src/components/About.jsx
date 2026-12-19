@@ -19,7 +19,7 @@ function About() {
           >
             ABOUT
             <br />
-            ME
+            <span className="text-outline">ME</span>
           </h2>
         </div>
         {/*RIGHT SIDE*/}
