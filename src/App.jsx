@@ -15,7 +15,6 @@ function App() {
       <About />
       <Process />
       <Project />
-      <ProjectCard />
     </main>
   );
 }
