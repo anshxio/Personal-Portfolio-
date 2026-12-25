@@ -131,3 +131,22 @@ button {
         }
     }
 }
+@keyframes terminal-blink {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.terminal-cursor {
+    animation: terminal-blink 1s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .terminal-cursor {
+        animation: none;
+    }
+}

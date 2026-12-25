@@ -1,4 +1,5 @@
 import ProjectCard from "./ProjectCard";
+import MiniRedisTerminal from "./MiniRedisTerminal";
 function Project() {
   return (
     <section id="projects" className="relative w-full bg-ink py-28">
@@ -22,14 +23,21 @@ function Project() {
           </p>
         </div>
         <div className=" mt-16 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-12">
-          <ProjectCard 
-                 number ="01"
-                 title ="InternFlow"
-                 category= "FULL-STACK PLATFORM">
-                  
-                 </ProjectCard>
+          <ProjectCard
+            number="01"
+            title="InternFlow"
+            category="FULL-STACK PLATFORM"
+            link="https://github.com/anshxio/internship-management-platform"
+          ></ProjectCard>
 
-          <div className="aspect-video border border-zinc-800">MiniRedis</div>
+          <ProjectCard
+            number="02"
+            title="MiniRedis"
+            category="SYSTEMS ENGINEERING"
+            link="https://github.com/anshxio/MiniRedis"
+          >
+            <MiniRedisTerminal />
+          </ProjectCard>
 
           <div className="aspect-video border border-zinc-800">
             Academic Management System
